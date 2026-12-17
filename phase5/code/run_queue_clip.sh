@@ -1,0 +1,2 @@
+# each line -> one EME run; info per cell saved next to the result
+cat queue_clip.txt | xargs -P 4 -L 1 bash -c 'tag=$(echo "$@" | tr " " "_"); INFO=/home/user/work/results/phase5_validation/eme/clip/info_$tag.json CLIP=1 CONJ=1 NW=1 /home/user/venv/bin/python eme_run.py "$@" >> /home/user/work/results/phase5_validation/eme/clip/device_conj.jsonl 2>> /home/user/work/results/phase5_validation/eme/err_$tag.log' _

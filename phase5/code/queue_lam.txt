@@ -1,0 +1,8 @@
+bl TE 0.01 20 4 sub 1.50
+bl TM 0.01 20 4 sub 1.50
+bl TE 0.01 20 4 sub 1.60
+bl TM 0.01 20 4 sub 1.60
+swgstrip TE 0.01 20 4 sub 1.50
+swgstrip TM 0.01 20 4 sub 1.50
+swgstrip TE 0.01 20 4 sub 1.60
+swgstrip TM 0.01 20 4 sub 1.60

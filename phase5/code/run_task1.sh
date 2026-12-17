@@ -1,0 +1,4 @@
+# Task 1: facet modes, unbounded (nosub) vs Si substrate under 3 um BOX (sub), grid 5 / 2.5 / 1.25 nm, window Y=12.5 and 16 um
+(for s in nosub sub; do for h in 0.005 0.0025 0.00125; do /home/user/venv/bin/python t_res.py $h $s bl_facet,swg_facet_r2 >> /home/user/work/results/phase5_validation/task1_facet/facet_${s}.jsonl 2>&1; done; done) &
+(for s in nosub sub; do /home/user/venv/bin/python t_res.py 0.005 $s swg_facet_r0 >> /home/user/work/results/phase5_validation/task1_facet/facet_${s}_emt0.jsonl 2>&1; /home/user/venv/bin/python t_res.py 0.0025 $s swg_facet_r0 >> /home/user/work/results/phase5_validation/task1_facet/facet_${s}_emt0.jsonl 2>&1; /home/user/venv/bin/python t_res.py 0.0025 $s bl_facet,swg_facet_r2 16 >> /home/user/work/results/phase5_validation/task1_facet/facet_${s}_Y16.jsonl 2>&1; done) &
+wait

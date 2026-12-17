@@ -1,0 +1,2 @@
+# each line -> one EME run; info per cell saved next to the result
+cat queue_imax.txt | xargs -P 4 -L 1 bash -c 'tag=$(echo "$@" | tr " " "_"); INFO=/home/user/work/results/phase5_validation/eme/imax/info_$tag.json IMAX=0.002 CONJ=1 NW=1 /home/user/venv/bin/python eme_run.py "$@" >> /home/user/work/results/phase5_validation/eme/imax/device_conj.jsonl 2>> /home/user/work/results/phase5_validation/eme/err_$tag.log' _
