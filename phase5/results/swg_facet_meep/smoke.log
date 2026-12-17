@@ -1,0 +1,24 @@
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+Using MPI version 4.1, 2 processes
+
+Elapsed run time = 147.0424 s
+Traceback (most recent call last):
+  File "/home/user/work/code/phase5/swg_leaky.py", line 36, in <module>
+    modes = [dict(f=m.freq, fi=m.decay, Q=m.Q, amp=abs(m.amp), err=m.error) for m in hv.modes]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/work/code/phase5/swg_leaky.py", line 36, in <listcomp>
+    modes = [dict(f=m.freq, fi=m.decay, Q=m.Q, amp=abs(m.amp), err=m.error) for m in hv.modes]
+                                                                   ^^^^^^^
+AttributeError: 'Mode' object has no attribute 'error'
+Traceback (most recent call last):
+  File "/home/user/work/code/phase5/swg_leaky.py", line 36, in <module>
+    modes = [dict(f=m.freq, fi=m.decay, Q=m.Q, amp=abs(m.amp), err=m.error) for m in hv.modes]
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/work/code/phase5/swg_leaky.py", line 36, in <listcomp>
+    modes = [dict(f=m.freq, fi=m.decay, Q=m.Q, amp=abs(m.amp), err=m.error) for m in hv.modes]
+                                                                   ^^^^^^^
+AttributeError: 'Mode' object has no attribute 'error'
+
+real	2m28.644s
+user	3m48.798s
+sys	0m0.382s

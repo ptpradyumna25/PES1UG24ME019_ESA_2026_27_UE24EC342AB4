@@ -1,0 +1,20 @@
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+Using MPI version 4.1, 2 processes
+Traceback (most recent call last):
+  File "/home/user/work/code/phase5/swg_leaky.py", line 61, in <module>
+    if mp.am_master(): print("RESULT " + json.dumps(out), flush=True)
+                                         ^^^^^^^^^^^^^^^
+  File "/home/user/pmp/lib/python3.11/json/__init__.py", line 231, in dumps
+    return _default_encoder.encode(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/pmp/lib/python3.11/json/encoder.py", line 200, in encode
+
+Elapsed run time = 303.8552 s
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/pmp/lib/python3.11/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/home/user/pmp/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type complex is not JSON serializable
