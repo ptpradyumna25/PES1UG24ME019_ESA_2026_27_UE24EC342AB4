@@ -1,0 +1,13 @@
+quantity,value
+min_period_nm,360
+duty_at_min_period,0.5
+bragg_period_limit_nm_at_n_B_1.444,519.4
+bragg_period_limit_nm_at_n_B_1.45,517.2
+bragg_period_limit_nm_at_n_B_1.6,468.8
+bragg_period_limit_nm_at_n_B_1.8,416.7
+bragg_period_limit_nm_at_n_B_2.15,348.8
+bragg_period_limit_nm_at_n_B_2.4,312.5
+jackfruit_block_nm_at_f0.35,87.5
+jackfruit_gap_nm_at_f0.35,162.5
+jackfruit_block_nm_at_f0.40,100.0
+jackfruit_gap_nm_at_f0.40,150.0
