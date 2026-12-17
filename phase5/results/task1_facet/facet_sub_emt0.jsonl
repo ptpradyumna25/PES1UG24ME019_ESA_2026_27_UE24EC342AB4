@@ -1,0 +1,4 @@
+{"case": "swg_facet_r0", "sub": true, "hf": 0.005, "Y": 12.5, "pol": "TE", "nodes": [176, 214], "neff": 1.4455, "leak_dB_mm": 1.8519, "eta": 0.7046, "z0": 0.6, "s": 4.6}
+{"case": "swg_facet_r0", "sub": true, "hf": 0.005, "Y": 12.5, "pol": "TM", "nodes": [176, 214], "neff": 1.44556, "leak_dB_mm": 9.4892, "eta": 0.7037, "z0": 0.5, "s": 4.8}
+{"case": "swg_facet_r0", "sub": true, "hf": 0.0025, "Y": 12.5, "pol": "TE", "nodes": [272, 306], "neff": 1.44549, "leak_dB_mm": 1.8533, "eta": 0.7051, "z0": 0.6, "s": 13.6}
+{"case": "swg_facet_r0", "sub": true, "hf": 0.0025, "Y": 12.5, "pol": "TM", "nodes": [272, 306], "neff": 1.44556, "leak_dB_mm": 9.494, "eta": 0.7041, "z0": 0.5, "s": 12.7}

@@ -1,0 +1,4 @@
+{"case": "bl_facet", "sub": true, "hf": 0.0025, "Y": 16.0, "pol": "TE", "nodes": [290, 323], "neff": 1.44678, "leak_dB_mm": 1.5982, "eta": 0.6272, "z0": 0.4, "s": 17.1}
+{"case": "bl_facet", "sub": true, "hf": 0.0025, "Y": 16.0, "pol": "TM", "nodes": [290, 323], "neff": 1.44433, "leak_dB_mm": 9.2311, "eta": 0.8119, "z0": 0.6, "s": 15.9}
+{"case": "swg_facet_r2", "sub": true, "hf": 0.0025, "Y": 16.0, "pol": "TE", "nodes": [290, 323], "neff": 1.44975, "leak_dB_mm": 1.1796, "eta": 0.4954, "z0": 0.1, "s": 15.2}
+{"case": "swg_facet_r2", "sub": true, "hf": 0.0025, "Y": 16.0, "pol": "TM", "nodes": [290, 323], "neff": 1.4498, "leak_dB_mm": 6.2428, "eta": 0.4996, "z0": -0.0, "s": 15.8}

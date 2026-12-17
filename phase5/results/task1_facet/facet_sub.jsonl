@@ -1,0 +1,12 @@
+{"case": "bl_facet", "sub": true, "hf": 0.005, "Y": 12.5, "pol": "TE", "nodes": [176, 214], "neff": 1.44719, "leak_dB_mm": 1.601, "eta": 0.5979, "z0": 0.3, "s": 4.4}
+{"case": "bl_facet", "sub": true, "hf": 0.005, "Y": 12.5, "pol": "TM", "nodes": [176, 214], "neff": 1.44442, "leak_dB_mm": 10.3975, "eta": 0.7887, "z0": 0.6, "s": 4.2}
+{"case": "swg_facet_r2", "sub": true, "hf": 0.005, "Y": 12.5, "pol": "TE", "nodes": [176, 214], "neff": 1.44978, "leak_dB_mm": 1.1874, "eta": 0.4929, "z0": -0.0, "s": 4.2}
+{"case": "swg_facet_r2", "sub": true, "hf": 0.005, "Y": 12.5, "pol": "TM", "nodes": [176, 214], "neff": 1.44983, "leak_dB_mm": 6.2368, "eta": 0.4972, "z0": -0.0, "s": 4.2}
+{"case": "bl_facet", "sub": true, "hf": 0.0025, "Y": 12.5, "pol": "TE", "nodes": [272, 306], "neff": 1.44678, "leak_dB_mm": 1.6695, "eta": 0.6204, "z0": 0.3, "s": 11.8}
+{"case": "bl_facet", "sub": true, "hf": 0.0025, "Y": 12.5, "pol": "TM", "nodes": [272, 306], "neff": 1.44426, "leak_dB_mm": 10.4454, "eta": 0.8012, "z0": 0.6, "s": 12.0}
+{"case": "swg_facet_r2", "sub": true, "hf": 0.0025, "Y": 12.5, "pol": "TE", "nodes": [272, 306], "neff": 1.44975, "leak_dB_mm": 1.1915, "eta": 0.494, "z0": -0.0, "s": 12.5}
+{"case": "swg_facet_r2", "sub": true, "hf": 0.0025, "Y": 12.5, "pol": "TM", "nodes": [272, 306], "neff": 1.4498, "leak_dB_mm": 6.2596, "eta": 0.4983, "z0": -0.0, "s": 12.3}
+{"case": "bl_facet", "sub": true, "hf": 0.00125, "Y": 12.5, "pol": "TE", "nodes": [458, 479], "neff": 1.44654, "leak_dB_mm": 1.7096, "eta": 0.6338, "z0": 0.4, "s": 46.1}
+{"case": "bl_facet", "sub": true, "hf": 0.00125, "Y": 12.5, "pol": "TM", "nodes": [458, 479], "neff": 1.44416, "leak_dB_mm": 10.4652, "eta": 0.8082, "z0": 0.6, "s": 40.7}
+{"case": "swg_facet_r2", "sub": true, "hf": 0.00125, "Y": 12.5, "pol": "TE", "nodes": [458, 479], "neff": 1.44972, "leak_dB_mm": 1.194, "eta": 0.4947, "z0": -0.0, "s": 47.9}
+{"case": "swg_facet_r2", "sub": true, "hf": 0.00125, "Y": 12.5, "pol": "TM", "nodes": [458, 479], "neff": 1.44978, "leak_dB_mm": 6.2735, "eta": 0.499, "z0": -0.0, "s": 44.3}

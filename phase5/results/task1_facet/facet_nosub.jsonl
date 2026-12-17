@@ -1,0 +1,12 @@
+{"case": "bl_facet", "sub": false, "hf": 0.005, "Y": 12.5, "pol": "TE", "nodes": [176, 234], "neff": 1.44768, "leak_dB_mm": 0.0376, "eta": 0.6743, "z0": -0.1, "s": 5.4}
+{"case": "bl_facet", "sub": false, "hf": 0.005, "Y": 12.5, "pol": "TM", "nodes": [176, 234], "neff": 1.44515, "leak_dB_mm": 0.263, "eta": 0.8855, "z0": -0.2, "s": 5.3}
+{"case": "swg_facet_r2", "sub": false, "hf": 0.005, "Y": 12.5, "pol": "TE", "nodes": [176, 234], "neff": 1.45009, "leak_dB_mm": 0.0095, "eta": 0.5415, "z0": -0.0, "s": 5.5}
+{"case": "swg_facet_r2", "sub": false, "hf": 0.005, "Y": 12.5, "pol": "TM", "nodes": [176, 234], "neff": 1.45009, "leak_dB_mm": 0.0111, "eta": 0.5417, "z0": -0.0, "s": 5.5}
+{"case": "bl_facet", "sub": false, "hf": 0.0025, "Y": 12.5, "pol": "TE", "nodes": [272, 326], "neff": 1.4473, "leak_dB_mm": 0.0482, "eta": 0.7014, "z0": -0.1, "s": 14.9}
+{"case": "bl_facet", "sub": false, "hf": 0.0025, "Y": 12.5, "pol": "TM", "nodes": [272, 326], "neff": 1.44501, "leak_dB_mm": 0.295, "eta": 0.8975, "z0": -0.2, "s": 16.9}
+{"case": "swg_facet_r2", "sub": false, "hf": 0.0025, "Y": 12.5, "pol": "TE", "nodes": [272, 326], "neff": 1.45006, "leak_dB_mm": 0.0097, "eta": 0.543, "z0": -0.0, "s": 15.8}
+{"case": "swg_facet_r2", "sub": false, "hf": 0.0025, "Y": 12.5, "pol": "TM", "nodes": [272, 326], "neff": 1.45006, "leak_dB_mm": 0.0113, "eta": 0.543, "z0": -0.0, "s": 15.2}
+{"case": "bl_facet", "sub": false, "hf": 0.00125, "Y": 12.5, "pol": "TE", "nodes": [458, 498], "neff": 1.44709, "leak_dB_mm": 0.0556, "eta": 0.7174, "z0": -0.1, "s": 57.1}
+{"case": "bl_facet", "sub": false, "hf": 0.00125, "Y": 12.5, "pol": "TM", "nodes": [458, 498], "neff": 1.44494, "leak_dB_mm": 0.3148, "eta": 0.9041, "z0": -0.2, "s": 56.2}
+{"case": "swg_facet_r2", "sub": false, "hf": 0.00125, "Y": 12.5, "pol": "TE", "nodes": [458, 498], "neff": 1.45004, "leak_dB_mm": 0.0098, "eta": 0.5439, "z0": -0.0, "s": 56.5}
+{"case": "swg_facet_r2", "sub": false, "hf": 0.00125, "Y": 12.5, "pol": "TM", "nodes": [458, 498], "neff": 1.45004, "leak_dB_mm": 0.0114, "eta": 0.5439, "z0": -0.0, "s": 56.7}
