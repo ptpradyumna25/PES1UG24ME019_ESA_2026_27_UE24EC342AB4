@@ -1,0 +1,18 @@
+TE 0 -> 1 W22 f500 T=0.9249 0.339 dB | Eov=0.9244 loss=0.341 dB
+TE 1 -> 2 W22 f571 T=0.9626 0.166 dB | Eov=0.9622 loss=0.167 dB
+TE 2 -> 3 W26 f571 T=0.8883 0.515 dB | Eov=0.8808 loss=0.551 dB
+TE 3 -> 4 W30 f571 T=0.9354 0.290 dB | Eov=0.9086 loss=0.416 dB
+TE 4 -> 5 W35 f571 T=0.9648 0.156 dB | Eov=0.9407 loss=0.266 dB
+TE 5 -> 6 W40 f571 T=0.9894 0.046 dB | Eov=0.9614 loss=0.171 dB
+TE 6 -> 7 W45 f571 T=1.0772 -0.323 dB | Eov=0.9476 loss=0.234 dB
+TE Ec -> strip450 T=1.0240 -0.103 dB | Eov=0.6284 loss=2.018 dB
+TE Ee -> strip450 T=1.0241 -0.104 dB | Eov=0.5158 loss=2.875 dB
+TM 0 -> 1 W22 f500 T=0.9218 0.354 dB | Eov=0.9213 loss=0.356 dB
+TM 1 -> 2 W22 f571 T=0.9614 0.171 dB | Eov=0.9610 loss=0.173 dB
+TM 2 -> 3 W26 f571 T=0.9608 0.174 dB | Eov=0.9578 loss=0.187 dB
+TM 3 -> 4 W30 f571 T=0.9860 0.061 dB | Eov=0.9828 loss=0.075 dB
+TM 4 -> 5 W35 f571 T=0.9839 0.070 dB | Eov=0.9789 loss=0.093 dB
+TM 5 -> 6 W40 f571 T=0.9935 0.028 dB | Eov=0.9898 loss=0.044 dB
+TM 6 -> 7 W45 f571 T=0.9966 0.015 dB | Eov=0.9930 loss=0.030 dB
+TM Ec -> strip450 T=0.7440 1.284 dB | Eov=0.7307 loss=1.363 dB
+TM Ee -> strip450 T=0.7432 1.289 dB | Eov=0.6906 loss=1.608 dB

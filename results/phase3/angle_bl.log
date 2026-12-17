@@ -1,0 +1,32 @@
+TE|air|psi0=0|inplane CE0=0.722 1dB window +7.12 / -7.12 deg
+TE|air|psi0=0|inplane FIBRE tilt 1 dB window +3.18 / -3.18 deg
+TE|air|psi0=0|vertical CE0=0.722 1dB window +7.18 / -7.17 deg
+TE|air|psi0=0|vertical FIBRE tilt 1 dB window +3.19 / -3.19 deg
+TE|air|psi0=8|inplane CE0=0.721 1dB window +6.95 / -7.07 deg
+TE|air|psi0=8|inplane FIBRE tilt 1 dB window +3.27 / -3.23 deg
+TE|air|psi0=8|vertical CE0=0.724 1dB window +7.13 / -7.02 deg
+TE|air|psi0=8|vertical FIBRE tilt 1 dB window +3.27 / -3.24 deg
+TE|matched|psi0=0|inplane CE0=0.747 1dB window +nan / -nan deg
+TE|matched|psi0=0|inplane FIBRE tilt 1 dB window +2.20 / -2.20 deg
+TE|matched|psi0=0|vertical CE0=0.747 1dB window +nan / -nan deg
+TE|matched|psi0=0|vertical FIBRE tilt 1 dB window +2.21 / -2.21 deg
+TE|matched|psi0=8|inplane CE0=0.747 1dB window +nan / -nan deg
+TE|matched|psi0=8|inplane FIBRE tilt 1 dB window +2.23 / -2.22 deg
+TE|matched|psi0=8|vertical CE0=0.747 1dB window +nan / -nan deg
+TE|matched|psi0=8|vertical FIBRE tilt 1 dB window +2.23 / -2.22 deg
+TM|air|psi0=0|inplane CE0=0.854 1dB window +5.79 / -5.79 deg
+TM|air|psi0=0|inplane FIBRE tilt 1 dB window +2.57 / -2.57 deg
+TM|air|psi0=0|vertical CE0=0.854 1dB window +5.76 / -5.76 deg
+TM|air|psi0=0|vertical FIBRE tilt 1 dB window +2.56 / -2.56 deg
+TM|air|psi0=8|inplane CE0=0.856 1dB window +5.75 / -5.67 deg
+TM|air|psi0=8|inplane FIBRE tilt 1 dB window +2.63 / -2.61 deg
+TM|air|psi0=8|vertical CE0=0.852 1dB window +5.64 / -5.72 deg
+TM|air|psi0=8|vertical FIBRE tilt 1 dB window +2.63 / -2.60 deg
+TM|matched|psi0=0|inplane CE0=0.883 1dB window +nan / -nan deg
+TM|matched|psi0=0|inplane FIBRE tilt 1 dB window +1.78 / -1.78 deg
+TM|matched|psi0=0|vertical CE0=0.883 1dB window +nan / -nan deg
+TM|matched|psi0=0|vertical FIBRE tilt 1 dB window +1.78 / -1.78 deg
+TM|matched|psi0=8|inplane CE0=0.883 1dB window +nan / -nan deg
+TM|matched|psi0=8|inplane FIBRE tilt 1 dB window +1.80 / -1.79 deg
+TM|matched|psi0=8|vertical CE0=0.883 1dB window +nan / -nan deg
+TM|matched|psi0=8|vertical FIBRE tilt 1 dB window +1.80 / -1.79 deg
