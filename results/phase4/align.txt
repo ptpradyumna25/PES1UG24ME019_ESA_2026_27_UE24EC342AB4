@@ -1,0 +1,5 @@
+# exact text, align.py (full-vector overlap of stored facet fields with a displaced SMF Gaussian w0 5.2 um; no Fresnel), 15 Dec 2026 ~23:30 local
+SWG swgA_0 TE eta0 0.8832 z0best -0.00 | lateral 1dB +-2.48 3dB +-4.37 um | vertical up 1dB 2.48 3dB 4.37, down 1dB 2.45 3dB 4.34 um
+SWG swgA_0 TM eta0 0.8861 z0best -0.00 | lateral 1dB +-2.51 3dB +-4.44 um | vertical up 1dB 2.51 3dB 4.44, down 1dB 2.48 3dB 4.41 um
+bilevel thin_t150_00 TE eta0 0.7473 z0best -0.05 | lateral 1dB +-2.20 3dB +-3.84 um | vertical up 1dB 2.21 3dB 3.85, down 1dB 2.17 3dB 3.81 um
+bilevel thin_t150_00 TM eta0 0.8834 z0best -0.05 | lateral 1dB +-2.60 3dB +-4.61 um | vertical up 1dB 2.61 3dB 4.63, down 1dB 2.57 3dB 4.58 um

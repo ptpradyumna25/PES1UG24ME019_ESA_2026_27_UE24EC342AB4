@@ -1,0 +1,7 @@
+# ridge-to-slab overlay (lateral offset dy of ridge on 810 nm slab), mode-overlap (Poynting), 1550 nm, ov_overlap.py on /content/out/sens
+OV TE dy=0 nm ridge_onset T=0.99924 (0.0033 dB)  slab_end T=0.97014 (0.1317 dB)
+OV TE dy=20 nm ridge_onset T=0.99897 (0.0045 dB)  slab_end T=0.96902 (0.1367 dB)
+OV TE dy=40 nm ridge_onset T=0.99898 (0.0044 dB)  slab_end T=0.96601 (0.1502 dB)
+OV TM dy=0 nm ridge_onset T=0.88256 (0.5425 dB)  slab_end T=0.85989 (0.6556 dB)
+OV TM dy=20 nm ridge_onset T=0.88197 (0.5455 dB)  slab_end T=0.86068 (0.6516 dB)
+OV TM dy=40 nm ridge_onset T=0.88569 (0.5272 dB)  slab_end T=0.86244 (0.6427 dB)

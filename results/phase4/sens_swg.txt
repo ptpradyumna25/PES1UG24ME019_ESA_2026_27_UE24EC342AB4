@@ -1,0 +1,21 @@
+# exact text from Colab (sens_stations.py 'swg', 3-D Bloch MPB, cell 20 um, rt 30, 24 px/period; facet W220/block 180 unless varied; SMF w0 5.2 fixed; leakage 3 um BOX at the station wavelength), pulled 16 Dec 02:05 local
+swg_H210_TE nB 1.44506 eta 0.8874 z0 0.0 te [0.994, 0.002] leak 0.5317
+swg_H210_TM nB 1.44475 eta 0.8671 z0 0.0 te [0.001, 0.996] leak 2.417
+swg_H230_TE nB 1.44543 eta 0.8733 z0 0.0 te [0.992, 0.003] leak 0.6253
+swg_H230_TM nB 1.44598 eta 0.8270 z0 0.0 te [0.004, 0.99] leak 4.139
+swg_W200_TE nB 1.44445 eta 0.7854 z0 0.0 te [0.998, 0.001] leak 0.269
+swg_W200_TM nB 1.44484 eta 0.8770 z0 0.0 te [0.002, 0.996] leak 2.631
+swg_W240_TE nB 1.44728 eta 0.7117 z0 0.0 te [0.984, 0.007] leak 0.7798
+swg_W240_TM nB 1.44580 eta 0.8432 z0 0.0 te [0.004, 0.991] leak 4.003
+swg_blk160_TE nB 1.44468 eta 0.8547 z0 0.0 te [0.997, 0.001] leak 0.3865
+swg_blk160_TM nB 1.44463 eta 0.8462 z0 0.0 te [0.001, 0.997] leak 2.122
+swg_blk200_TE nB 1.44610 eta 0.8151 z0 0.0 te [0.989, 0.004] leak 0.7261
+swg_blk200_TM nB 1.44593 eta 0.8313 z0 0.0 te [0.004, 0.99] leak 4.095
+swg_lam1.50_TE nB 1.44606 eta 0.8062 z0 0.0 te [0.989, 0.004] leak 0.6864
+swg_lam1.50_TM nB 1.44591 eta 0.8207 z0 0.0 te [0.004, 0.99] leak 3.918
+swg_lam1.60_TE nB 1.44481 eta 0.8687 z0 0.0 te [0.996, 0.002] leak 0.4509
+swg_lam1.60_TM nB 1.44476 eta 0.8640 z0 0.0 te [0.001, 0.996] leak 2.48
+swg_lam1.45_TM nB 1.4472 eta 0.68244 z0 0.0 te [0.006592356970733812, 0.9849269735905714] leak 4.00789
+swg_lam1.45_TE nB 1.44743 eta 0.66372 z0 0.0 te [0.9840496738680418, 0.00703725286214676] leak 0.6775
+swg_lam1.65_TE nB 1.44457 eta 0.80514 leak 0.33886 [0.998, 0.001]
+swg_lam1.65_TM nB 1.44454 eta 0.79166 leak 1.8568 [0.001, 0.998]

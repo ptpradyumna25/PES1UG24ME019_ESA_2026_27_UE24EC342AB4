@@ -1,0 +1,42 @@
+# exact text, /content/out/fdtd/queue.log + queue2.log (3-D Meep FDTD, 8 MPI ranks, res 30 px/um unless noted; T = forward fundamental-mode power ratio out/in; R = backward at input)
+RESULT swg_N0_TE_r30 T1550=0.9997 (0.001 dB) <T>=0.9998 R1550=0.0001 sec=337          [sanity: strip only]
+RESULT swg_N6_TE_r30 T1550=0.2014 (6.959 dB) <T>=0.2433 R1550=0.2614 sec=438          [W450 SWG pair]
+RESULT swg_N6_TM_r30 T1550=0.5654 (2.476 dB) <T>=0.5915 R1550=0.0060 sec=480
+(res 20 smoke test: swg_N6_TE_r20 T1550=0.2053 <T>=0.2383 R=0.2048)
+RESULT swg_N8_TE_r30_W300_s200 T1550=0.8708 (0.601 dB) <T>=0.8763 R1550=0.0159 sec=608
+RESULT swg_N8_TE_r30_W350_s220 T1550=0.8269 (0.826 dB) <T>=0.7985 R1550=0.0404 sec=653
+RESULT swg_N8_TE_r30_W400_s250 T1550=0.8211 (0.856 dB) <T>=0.5817 R1550=0.0651 sec=620
+RESULT swg_N8_TM_r30_W300_s200 T1550=0.8848 (0.532 dB) <T>=0.8692 R1550=0.0015 sec=971
+RESULT swg_N8_TM_r30_W350_s220 T1550=0.8865 (0.523 dB) <T>=0.8695 R1550=0.0035 sec=691
+RESULT swg_N8_TM_r30_W400_s250 T1550=0.8460 (0.726 dB) <T>=0.8306 R1550=0.0071 sec=807
+RESULT ronset_N0_TE_r30 T1550=0.9973 (0.012 dB) <T>=0.9968 R1550=0.0002 sec=763
+RESULT ronset_N0_TM_r30 T1550=0.8573 (0.669 dB) <T>=0.8668 R1550=0.0001 sec=1464
+RESULT slabend_N0_TE_r30 T1550=0.9834 (0.073 dB) <T>=0.9831 R1550=0.0021 sec=1025
+RESULT swg_N12_TM_r30_W300_s200 T1550=0.8443 (0.735 dB) <T>=0.8269 R1550=0.0032 sec=1088      [queue3, 4 ranks]
+RESULT swg_N8_TE_r30_W280_s180 T1550=0.6919 (1.599 dB) <T>=0.6875 R1550=0.0084 sec=1013       [width bias -20 nm; see LOG: strip 180 mode decay ~1.2 um vs 1.5 um half-cell -> suspect cell clipping]
+RESULT swg_N8_TM_r30_W280_s180 T1550=0.9020 (0.448 dB) <T>=0.8917 R1550=0.0013 sec=1007
+RESULT swg_N8_TM_r30_W320_s220 T1550=0.8722 (0.594 dB) <T>=0.8539 R1550=0.0027 sec=994
+RESULT swg_N8_TE_r40_W300_s200 T1550=0.8571 (0.670 dB) <T>=0.8683 R1550=0.0211 sec=2171      [res 40, 4 ranks]
+RESULT swg_N8_TM_r40_W300_s200 T1550=0.8950 (0.482 dB) <T>=0.8812 R1550=0.0024 sec=1583      [res 40, 4 ranks]
+RESULT swg_N8_TE_r30_W300_s200 [EXTRA=1 um/side, cell interior 6x5 um] T1550=0.9072 (0.423 dB) <T>=0.9157 R1550=0.0153 sec=2168
+RESULT swg_N8_TM_r30_W300_s200 [EXTRA=1 um/side] T1550=0.9060 (0.428 dB) <T>=0.8947 R1550=0.0017 sec=2096
+RESULT swg_N12_TE_r30_W300_s200 [EXTRA=1 um/side] T1550=0.9127 (0.397 dB) <T>=0.9146 R1550=0.0097 sec=2274
+RESULT swg_N12_TM_r30_W300_s200 [EXTRA=1 um/side] T1550=0.8784 (0.563 dB) <T>=0.8678 R1550=0.0033 sec=1788
+RESULT swg_N8_TE_r30_W300_s200 [EXTRA=2 um/side, interior 8x7 um] T1550=0.9278 (0.326 dB) <T>=0.9314 R1550=0.0155 sec=2711
+RESULT swg_N8_TE_r30_W280_s180 [EXTRA=1] T1550=0.7595 (1.195 dB) <T>=0.7493 R1550=0.0057 sec=1282
+RESULT swg_N8_TE_r30_W320_s220 [EXTRA=1] T1550=0.8961 (0.477 dB) <T>=0.9099 R1550=0.0354 sec=1411
+RESULT swg_N8_TM_r30_W280_s180 [EXTRA=1] T1550=0.9477 (0.233 dB) <T>=0.9421 R1550=0.0016 sec=1297
+RESULT swg_N8_TM_r30_W320_s220 [EXTRA=1] T1550=0.8899 (0.506 dB) <T>=0.8749 R1550=0.0030 sec=1216
+RESULT swg_N0_TE_r30_W300_s200 [EXTRA=1, straight 200 nm strip reference] T1550=0.9745 (0.112 dB) <T>=0.9689 R1550=0.0000 sec=1176
+RESULT swg_N0_TM_r30_W300_s200 [EXTRA=1, straight 200 nm strip reference] T1550=0.9753 (0.109 dB) <T>=0.9730 R1550=0.0000 sec=1109
+RESULT swg_N0_TE_r30_W300_s200 [EXTRA=0, smallest cell 4x3, straight 200 nm strip] T1550=0.9013 (0.451 dB) <T>=0.9016 R1550=0.0000 sec=534
+RESULT st_thin810_N0_TM_r30 [straight thin level 810x150, bi-level cell 5x4] T1550=0.9885 (0.050 dB) <T>=0.9899 R1550=0.0000 sec=999
+RESULT st_r180_N0_TM_r30 [straight 180 ridge on 810 slab] T1550=0.9939 (0.027 dB) <T>=0.9944 R1550=0.0000 sec=936
+RESULT st_r450_N0_TM_r30 [straight 450 ridge on 810 slab, 5x4 cell] T1550=0.9944 (0.024 dB) <T>=0.9964 R1550=0.0001 sec=589
+RESULT st_s450_N0_TM_r30 [straight 450x220 wire, bi-level cell 5x4] T1550=0.9941 (0.026 dB) <T>=0.9948 R1550=0.0001 sec=375
+RESULT swg_N0_TE_r30_W280_s180 [EXTRA=1, straight 180 nm strip reference] T1550=0.9297 (0.316 dB) <T>=0.9270 R1550=0.0000 sec=639
+RESULT swg_N0_TM_r30_W280_s180 [EXTRA=1, straight 180 nm strip reference] T1550=0.9683 (0.140 dB) <T>=0.9607 R1550=0.0000 sec=650
+RESULT swg_N0_TE_r30_W320_s220 [EXTRA=1, straight 220 nm strip reference] T1550=0.9736 (0.116 dB) <T>=0.9742 R1550=0.0000 sec=660
+RESULT swg_N0_TM_r30_W320_s220 [EXTRA=1, straight 220 nm strip reference; 220x220 square -> TE/TM degenerate] T1550=0.9735 (0.117 dB) <T>=0.9742 R1550=0.0000 sec=587
+RESULT st_thin810_N0_TM_r30 [RERUN after reset, identical] T1550=0.9885 (0.050 dB) <T>=0.9899 sec=530
+RESULT st_r180_N0_TM_r30 [RERUN after reset, identical] T1550=0.9939 (0.027 dB) <T>=0.9944 sec=499
